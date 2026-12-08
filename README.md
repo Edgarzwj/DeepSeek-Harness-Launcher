@@ -1,3 +1,5 @@
+<p align="right"><strong>中文</strong> | <a href="./README_EN.md">English</a></p>
+
 <h1 align="center">DeepSeek Harness Launcher</h1>
 
 <p align="center">
